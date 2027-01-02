@@ -42,6 +42,12 @@ The standalone verification script (`lhfj-cw9d-short-spectrum.py`) and all seven
 python lhfj-cw9d-short-spectrum.py --output short-spectrum-results.csv
 ```
 
+### Reproduce the Half-Twist Scan (Section 4.2, 119 Eigenvalues)
+
+```bash
+python lhfj-cw9d-short-spectrum.py --lengths 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 --derivatives 2 --thetas 1.5707963267948966 --output half-twist-scan.csv
+```
+
 ### Additional Verification Modes
 
 The script provides built-in flags for all extended checks reported in Sections 4.2–4.9:
