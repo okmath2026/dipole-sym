@@ -23,9 +23,9 @@ National Natural Science Foundation of China (Grant No. 11871417);
 (Grant No. 2026jsfz-b004).
 
 Author contributions:
-Y.Z.: conceptualization, methodology, formal analysis, investigation,
-writing--original draft, and writing--review and editing.
-Q.Z.: methodology, formal analysis, investigation, software, validation,
+Y.Z.: conceptualization, formal analysis, investigation, and
+writing--review and editing.
+Q.Z.: methodology, investigation, software, validation,
 writing--original draft, and writing--review and editing.
 
 Description:
